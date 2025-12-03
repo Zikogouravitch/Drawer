@@ -14,10 +14,10 @@ import * as ImagePicker from 'expo-image-picker';
 
 export default function ProfileScreen({ navigation }) {
   const [user, setUser] = useState({
-    name: 'John Doe',
-    email: 'john.doe@example.com',
-    phone: '+1 234 567 8900',
-    location: 'Paris, France',
+    name: 'zakaria',
+    email: 'ziko@gmail.com',
+    phone: '+212 645 6789',
+    location: 'CASABLANCA, MAROC',
     bio: 'Développeur React Native passionné par les applications mobiles.',
   });
   

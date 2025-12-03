@@ -15,8 +15,8 @@ export default function HomeScreen({ navigation }) {
       {/* Header avec bienvenue */}
       <View style={styles.header}>
         <View style={styles.welcomeSection}>
-          <Text style={styles.welcomeText}>Bonjour, 👋</Text>
-          <Text style={styles.userName}>John Doe</Text>
+          <Text style={styles.welcomeText}>Bonjour,</Text>
+          <Text style={styles.userName}>zakaria</Text>
         </View>
         <TouchableOpacity 
           style={styles.menuButton}
